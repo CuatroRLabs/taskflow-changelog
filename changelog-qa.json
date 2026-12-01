@@ -2,6 +2,19 @@
   "versiones": [
     {
       "plataforma": "web",
+      "version": "2.4.50.2",
+      "fecha": "01-12-2026",
+      "cambios": [
+        {
+          "modulo": "general",
+          "nombre": "Estabilidad y mejoras internas",
+          "descripcion": "Actualización de componentes y dependencias base del sistema para optimizar el rendimiento, la seguridad y la estabilidad general de la plataforma.",
+          "tipo": "mantenimiento"
+        }
+      ]
+    },
+    {
+      "plataforma": "web",
       "version": "2.4.50.1",
       "fecha": "25-11-2026",
       "cambios": [
