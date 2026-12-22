@@ -2,6 +2,45 @@
   "versiones": [
     {
       "plataforma": "web",
+      "version": "2.4.53.1",
+      "fecha": "21-12-2026",
+      "cambios": [
+        {
+          "modulo": "internal",
+          "nombre": "Reciclaje respeta el permiso Ver al entrar por la URL",
+          "descripcion": "Si el perfil no tiene permiso para ver Reciclaje, al abrir la sección de forma directa ya no se muestra el listado de órdenes. En su lugar aparece el aviso de que no hay permiso. Si los permisos no se pueden cargar, se informa el error y se pide intentar de nuevo.",
+          "tipo": "fix"
+        }
+      ]
+    },
+    {
+      "plataforma": "web",
+      "version": "2.4.52.1",
+      "fecha": "21-12-2026",
+      "cambios": [
+        {
+          "modulo": "internal",
+          "nombre": "Filtro de fechas en el listado de Reciclaje",
+          "descripcion": "En Reciclaje, las fechas Desde y Hasta ahora recortan el listado de órdenes, incluidos esos dos días. El filtro de estado se aplica junto con ese rango. Si no hay órdenes en las fechas elegidas, el listado queda vacío y la exportación avisa que no hay datos.",
+          "tipo": "fix"
+        }
+      ]
+    },
+    {
+      "plataforma": "web",
+      "version": "2.4.51.1",
+      "fecha": "10-12-2026",
+      "cambios": [
+        {
+          "modulo": "general",
+          "nombre": "El nombre del perfil no puede quedar vacío",
+          "descripcion": "Al crear un perfil en Gestión Interna, Gestión Externa o Inventario, el nombre debe incluir al menos una letra. Ya no se acepta un nombre vacío o formado solo por espacios. Al abrir Crear perfil, el formulario parte limpio.",
+          "tipo": "fix"
+        }
+      ]
+    },
+    {
+      "plataforma": "web",
       "version": "2.4.50.2",
       "fecha": "01-12-2026",
       "cambios": [
